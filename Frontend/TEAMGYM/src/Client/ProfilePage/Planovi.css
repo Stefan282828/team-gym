@@ -1,0 +1,133 @@
+.planovi-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.planovi-heading {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.planovi-list {
+  display: flex;
+  justify-content: center;
+}
+
+.planovi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-gap: 20px;
+}
+
+.planovi-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  border: 1px solid #dddddd;
+}
+
+.planovi-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.planovi-slika {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 10px;
+}
+
+.planovi-content {
+  text-align: center;
+}
+
+.planovi-naziv {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+.planovi-tip-jela,
+.planovi-jelo,
+.planovi-kolicina,
+.planovi-grupa-misica,
+.planovi-vezba {
+  margin-bottom: 5px;
+  color: #666666;
+}
+
+.planovi-naziv,
+.planovi-tip-jela,
+.planovi-jelo,
+.planovi-kolicina,
+.planovi-grupa-misica,
+.planovi-vezba {
+  color: #333333;
+}
+
+.planovi-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.planovi-form label {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.planovi-form input[type='text'] {
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.planovi-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 17px;
+}
+
+.planovi-form button:hover {
+  background-color: #0056b3;
+}
+
+.planovi-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.planovi-table th,
+.planovi-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.planovi-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.planovi-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.planovi-table tbody tr:hover {
+  background-color: #ebebeb;
+}

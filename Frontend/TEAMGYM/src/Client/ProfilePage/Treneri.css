@@ -1,0 +1,254 @@
+.treneri-container {
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 15px;
+}
+
+.trener-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border: 2px solid transparent;
+    transition: background-color 0.5s ease;
+    transition: transform 0.3s ease;
+  }
+  
+  .trener-card:hover {
+    background-color: rgb(204, 204, 204);
+    transform: translateY(-5px);
+  }
+  
+  .trener-card:hover .plati {
+    background-color: teal;
+  }
+
+.trener-image-container {
+  flex: 0 0 200px;
+  margin-right: 20px;
+}
+
+.trener-image {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.trener-info-container {
+  flex: 1;
+}
+
+.trener-info {
+  margin-bottom: 10px;
+}
+
+.trener-buttons {
+  margin-top: 10px;
+}
+
+.zakazi-trening {
+  background-color: lightcoral;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.zakazi-trening:hover {
+  background-color: #0056b3;
+}
+
+.trener-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trener-modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 800px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.close-modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.close-modal:hover {
+  background-color: #c82333;
+}
+
+.modal-title {
+  margin-top: 0;
+  text-align: center;
+}
+
+.modal-paragraf{
+  text-align: center;
+  font-size: 20px;
+}
+
+.usluge-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 20px;
+}
+
+.usluga-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.usluga-card:hover {
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cena {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.plati {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.plati:hover {
+  background-color: #1e7e34;
+}
+
+.trener-name {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.confirmation-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirmation-modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 400px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.confirmation-modal-content .modal-title {
+  margin-top: 0;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.confirmation-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.confirmation-buttons button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.confirmation-buttons .potvrdi-placanje {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confirmation-buttons .potvrdi-placanje:hover {
+  background-color: #1e7e34;
+}
+
+.confirmation-buttons .odustani-placanje {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confirmation-buttons .odustani-placanje:hover {
+  background-color: #c82333;
+}
+
+.options-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.option-card {
+  width: 30%;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .options-container {
+    flex-wrap: wrap;
+  }
+
+  .option-card {
+    width: 100%;
+  }
+}

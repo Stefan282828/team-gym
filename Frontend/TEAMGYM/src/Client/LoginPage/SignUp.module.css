@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+
+
+.klasa{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* background-color: #efefef; */
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.4),
+      rgba(255, 255, 255, 0.4)
+    ),
+    url("https://images.unsplash.com/photo-1593079831268-3381b0db4a77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80");
+  background-size: cover;
+}
+.box{
+
+  position:relative;
+  width: 380px;
+  height: 1300px;
+  overflow-y: auto;
+  /* background: var(--color_secondary); */
+  border-radius: 8px;
+  overflow: hidden;
+}
+/* .box::before
+{
+  content: '' ;
+  position: absolute;
+  top:-50%;
+  left: -50%;
+  width: 380px;
+  height: 750px;
+  background: linear-gradient(0deg,transparent,transparent,#45f3ff,#45f3ff,#45f3ff);
+  z-index: 1;
+  transform-origin: bottom right;
+  animation: animate 6s linear infinite;
+}
+.box::after
+{
+  content: '' ;
+  position: absolute;
+  top:-50%;
+  left: -50%;
+  width: 380px;
+  height: 420px;
+  background: linear-gradient(0deg,transparent,transparent,#45f3ff,#45f3ff,#45f3ff);
+  z-index: 1;
+  transform-origin: bottom right;
+  animation: animate 12s linear infinite;
+  animation-delay: -6s;
+}
+@keyframes animate {
+  0%
+  {
+    transform:rotate(0deg);
+  }
+  100%
+  {
+    transform: rotate(360deg);
+  }
+} */
+label{
+  margin-bottom: -20px;
+}
+
+.box form{
+  position: absolute;
+  inset: 4px;
+  background: transparent;
+  padding: 0px 40px;
+  border-radius: 8px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+.box form h2
+{
+  color: black;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: 0.1em;
+  font-size: 40px;
+}
+.box form .inputBox
+{
+  position: relative;
+  width: 300px;
+  margin-top: 20px;
+  background-color: white;
+}
+.box form .inputBox input
+{
+  position: relative;
+  width: 100%;
+  padding: 10px 10px 10px;
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+  color: black;
+  font-size: 1em;
+  letter-spacing: 0.05em;
+  transition: 0.5s;
+  z-index:10;
+  border: 1px solid grey;
+}
+.box form .inputBox span
+{
+  position: absolute;
+  left: 0;
+  padding: 11px 5px 10px;
+  pointer-events: none;
+  color: #8f8f8f;
+}
+.box form .inputBox input:valid ~ span,
+.box form .inputBox input:focus ~ span
+{
+  color: #fff;
+  font-size: 0.75em;
+  /* transform: translateY(-34px); */
+}
+.box form .inputBox i
+{
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:100%;
+  height: 2px;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  transition:0.5s;
+  pointer-events: none;
+}
+.box form .inputBox input:valid ~ i,
+.box form .inputBox input:focus ~ i
+{
+  height: 44px;
+}
+.box form .links
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.box form .links a {
+  margin: 10px 0;
+  font-size: 0.75em;
+  text-decoration: none;
+  color: black;
+  background-color: teal; /* Dodatna linija za promenu pozadinske boje */
+  color: white; /* Dodatna linija za promenu boje teksta */
+  padding: 5px 10px; /* Dodatna linija za dodavanje prostora oko teksta */
+  border-radius: 4px; /* Dodatna linija za zaobljene ivice */
+  width: 48%; /* Dodatna linija za podelu prostora na dve polovine */
+  text-align: center;
+}
+
+.box form .links a:hover,
+.box form .links a:nth-child(2) {
+  background-color: rgb(65, 65, 255); /* Dodatna linija za promenu pozadinske boje prilikom hovera */
+}
+.box form input[type="submit"]
+{
+  border:none;
+  outline:none;
+  padding: 9px 25px;
+  background-color: lightcoral;
+  color:white;
+  cursor: pointer;
+  font-size: 0.9em;
+  border-radius: 4px;
+  font-weight: 600;
+  width: 300px;
+  margin-top:10px;
+}
+.box form input[type="submit"]:active
+{
+  opacity: 0.8;
+  color:var(--color_secondary);
+}
+
+.SignUp_links__fQKuy
+{
+  color:var(--color_secondary);
+}
+.box form input[type="file"]
+{
+  color:black;
+}
+.box form span
+{
+  color:white;
+}
+
+.box form .links input[type="file"] {
+  width: 100%;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.box form .links label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 30px;
+  background-color: teal;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.box form .checkboxBox {
+  display: flex;
+  align-items: center;
+  margin-top: 0px;
+}
+
+.box form .checkboxBox label {
+  margin-right: 10px;
+  margin-top: -18px;
+  margin-left: 30px;
+}
+
+.box form .checkboxBox input[type="radio"] {
+  margin-right: 15px;
+  margin-left: 0px;
+}
